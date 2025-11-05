@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    background: linear-gradient(to right ,#fbc2eb,#a6c1ee);
+}
+h1{
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    right: 400px;
+}
+.container{
+    height: 10vmin;
+    position: relative;
+    right: 100px;
+    display: flex;
+    display: inline-block;
+    justify-content:center;
+    text-align: center;
+}
+.game{
+    
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items: center;
+    gap:1.3vmin;
+    transition: all 1s ease-in 2s;
+}
+.box{
+    font-size: 15vmin;
+    height: 18vmin;
+    width:18vmin;
+    position: relative;
+    left: 10vmin;
+    border-radius: 10px;
+    background-color: white;
+    color: brown;
+   
+}
+
+#reset-btn{
+   
+    padding: 1rem;
+    font-size: 1.25rem ;
+    background-color: #191913;
+    color: white;
+    position: relative;
+    left:30vmin;
+    top:10vmin;
+}
